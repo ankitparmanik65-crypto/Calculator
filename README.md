@@ -15,3 +15,5 @@ A responsive Calculator built with HTML5, CSS3, and JavaScript, featuring a clea
 - 🖱️ Smooth Hover Effects
 - 📱 Responsive Design
 - ⚡ Built with HTML, CSS & JavaScript
+
+⭐ If you like this project, don't forget to Star ⭐ the repository!
